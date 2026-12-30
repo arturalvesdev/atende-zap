@@ -1,0 +1,31 @@
+{
+  "nome": "Barbearia Exemplo",
+  "ramo": "barbearia",
+  "endereco": "Rua das Flores, 100, Centro",
+  "pagamento": "Pix, dinheiro e cartão",
+  "fuso": "America/Sao_Paulo",
+  "tom": "simpático, direto e informal na medida",
+  "intervaloMin": 30,
+  "antecedenciaMin": 60,
+  "diasAFrente": 30,
+  "horarios": {
+    "dom": [],
+    "seg": [],
+    "ter": [["09:00", "12:00"], ["13:00", "19:00"]],
+    "qua": [["09:00", "12:00"], ["13:00", "19:00"]],
+    "qui": [["09:00", "12:00"], ["13:00", "19:00"]],
+    "sex": [["09:00", "12:00"], ["13:00", "20:00"]],
+    "sab": [["08:00", "17:00"]]
+  },
+  "folgas": ["2026-12-25", "2027-01-01"],
+  "profissionais": ["Carlos", "Rafa"],
+  "servicos": [
+    { "nome": "Corte", "preco": 45, "duracaoMin": 30 },
+    { "nome": "Barba", "preco": 35, "duracaoMin": 30 },
+    { "nome": "Corte e barba", "preco": 70, "duracaoMin": 60 }
+  ],
+  "perguntas": [
+    { "p": "Tem estacionamento?", "r": "Não temos, mas dá para parar na rua em frente." },
+    { "p": "Atende criança?", "r": "Sim, a partir de 3 anos." }
+  ]
+}

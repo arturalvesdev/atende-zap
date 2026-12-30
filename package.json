@@ -1,0 +1,16 @@
+{
+  "name": "atende-zap",
+  "version": "0.1.0",
+  "description": "Atendente de IA no WhatsApp para pequenos negócios brasileiros: responde clientes e marca horários. Zero dependências.",
+  "type": "module",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/servidor.js",
+    "chat": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/terminal.js",
+    "agenda": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/ver-agenda.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": { "node": ">=22.13" },
+  "keywords": ["whatsapp", "chatbot", "agendamento", "ia", "claude", "barbearia", "clinica", "brasil"],
+  "license": "MIT"
+}
